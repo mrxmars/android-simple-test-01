@@ -1,0 +1,12 @@
+#!/bin/bash
+
+git config --global user.name "coursedemo"
+git config --global user.email "coursedemo@outlook.com"
+
+#git config --global credential.helper store
+## can clear the git credential helper cache with command:
+##     git credential-cache exit
+##
+#git config --global credential.helper cache
+git config --global credential.helper 'cache --timeout 28800'
+
